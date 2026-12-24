@@ -36,4 +36,6 @@ order_id, customer_name, product, category, price, profit, quantity, order_date
 
 ## Author
 Nagireddy Rakada Rupesh
-LinkedIn: linkedin.com/in/rakada-rupesh
+LinkedIn: www.linkedin.com/in/rakada-rupesh
+Email: nagireddyrakadarupesh@gmail.com
+Phone: +91 8374792489
